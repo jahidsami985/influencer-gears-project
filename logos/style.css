@@ -54,13 +54,22 @@ nav{
     max-width: 1440px;
      display: grid;
      grid-template-columns: repeat(3,1fr);
-      
+      gap:40px;
+    
 
 }
 .grid-item{
-   box-shadow: 0 px 0px 20px 6px gray;
+   box-shadow: 0px  6px 20px rgb(172, 168, 168);
+
+   padding:5px;
+   border:none ;
+   border-radius: 5px;;
+ 
 
     
+}
+.grid-item img{
+    width: 100%;
 }
 .grid-item h2{
     font-size: 28px;
@@ -94,7 +103,7 @@ line-height: 150%;
     margin-top: 100px;
  display: flex;
  justify-content: space-between;
- gap: 10px;
+
    
   
 
@@ -118,5 +127,8 @@ line-height: 150%;
     color: rgba(217, 219, 225, 1);
     text-align: 24px;
    
+
+}
+@media (min-width: 600px) {
 
 }
