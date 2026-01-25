@@ -129,6 +129,60 @@ line-height: 150%;
    
 
 }
-@media (min-width: 600px) {
+@media (max-width: 575.98px) {
+    .nav-container h2{
+        margin: 0px auto;
+        align-items: center;
+        font-size: 16px;
+    }
+   
+     .nav-container ul{
+       display: none;
+     }
+     .banner{
+        margin:  0px auto;
+     }
+     .banner-container{
+      flex-direction:column-reverse;
+      align-items: center;
+      
+     }
+     .banner-txt{
+        width: 404px;
+        height: 222px;
+        text-align: center;
+        margin-bottom: 50.5px;
+     }
+     .body-one{
+          margin:  0px auto;
+
+     }
+     .ul-container{
+        width: 275.21px;
+        height: 61.46px;
+        gap :30px;
+        padding: 10px;
+   
+     }
+     .cards{
+         margin:  0px auto;
+         align-items: center;
+         width: 329px;
+         height: 4504px;
+     }
+     .grid-container{
+       display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 100%;
+     }
+     .featured-container{
+        flex-direction: column;
+        text-align: center;
+
+     }
+ footer{
+
+ }
 
 }
